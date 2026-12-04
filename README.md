@@ -3,7 +3,7 @@
 # Enhanced GAME80IC on CP/M
 We have enhanced the functionality of GAME80IC so that BDOS CALL can be called from the GAME program.
 
-(はじめに)
+# はじめに
 <br>
 GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまとめたものです。<br>
 <br>    
@@ -20,7 +20,7 @@ CP/M上で動くGAME80ICを公開しました。<br>
 ※Ver.04からは、Z80のコードを使っているので、8080、8085では動作しません。
 <br>
 <br>
-1. GAME（GAME言語）とは？
+#1. GAME（GAME言語）とは？
 <br><br>
 （概要） 
 
