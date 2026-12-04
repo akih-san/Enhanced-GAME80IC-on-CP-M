@@ -4,22 +4,22 @@
 We have enhanced the functionality of GAME80IC so that BDOS CALL can be called from the GAME program.
 
 (はじめに)
-
-    GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまとめたものです。
-    
-    [EMUZ80-MON Rev.B03](https://github.com/akih-san/EMUZ80-MON/tree/main/Rev.B03)で初めて公開しました。
-    その後、[GAME and VTL for CP/M](https://github.com/akih-san/GAME-and-VTL-for-CP-M/tree/main)で
-    CP/M上で動くGAME80ICを公開しました。
-
-    今回、GAME80ICに、以下の機能拡張を追加し、Ver.04としました。
-    
-    　- GAME80IC起動時に、プログラムファイル、またはバイナリファイルをロードする機能
-      - 起動後に、コマンドでプログラムファイル、またはバイナリファイルをロード、セーブする機能
-      - プログラムで、CP/MのBDOS CALLを呼び出す機能
-
-    ※Ver.04からは、Z80のコードを使っているので、8080、8085では動作しません。
-
-
+<br>
+GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまとめたものです。<br>
+<br>    
+[EMUZ80-MON Rev.B03](https://github.com/akih-san/EMUZ80-MON/tree/main/Rev.B03)で初めて公開しました。<br>
+その後、[GAME and VTL for CP/M](https://github.com/akih-san/GAME-and-VTL-for-CP-M/tree/main)で<br>
+CP/M上で動くGAME80ICを公開しました。<br>
+<br>
+今回、GAME80ICに、以下の機能拡張を追加し、Ver.04としました。<br>
+<br>
+　- GAME80IC起動時に、プログラムファイル、またはバイナリファイルをロードする機能
+  - 起動後に、コマンドでプログラムファイル、またはバイナリファイルをロード、セーブする機能
+  - プログラムで、CP/MのBDOS CALLを呼び出す機能
+<br>
+※Ver.04からは、Z80のコードを使っているので、8080、8085では動作しません。
+<br>
+<br>
 1. GAME（GAME言語）とは？
 
 （概要） 
