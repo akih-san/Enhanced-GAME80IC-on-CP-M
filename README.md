@@ -3,10 +3,10 @@
 # Enhanced GAME80IC on CP/M
 We have enhanced the functionality of GAME80IC so that BDOS CALL can be called from the GAME program.
 
-1. はじめに
+(はじめに)
 
-GAME80ICは、[EMUZ80-MON Rev.B03](https://github.com/akih-san/EMUZ80-MON/tree/main/Rev.B03)で初めて
-公開しました。GAME80インタプリタとGAME80コンパイラを一つにまとめたものです。
+GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまとめたものです。
+[EMUZ80-MON Rev.B03](https://github.com/akih-san/EMUZ80-MON/tree/main/Rev.B03)で初めて公開しました。
 その後、[GAME and VTL for CP/M](https://github.com/akih-san/GAME-and-VTL-for-CP-M/tree/main)で
 CP/M上で動くGAME80ICを公開しました。
 今回、GAME80ICに、以下の機能拡張を追加し、Ver.04としました。
@@ -17,7 +17,7 @@ CP/M上で動くGAME80ICを公開しました。
 ※Ver.04からは、Z80のコードを使っているので、8080、8085では動作しません。
 
 
-2. GAME（GAME言語）とは？
+1. GAME（GAME言語）とは？
 
 （概要） 
 
