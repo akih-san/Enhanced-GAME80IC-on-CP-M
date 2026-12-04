@@ -1,6 +1,6 @@
 # Under construction
 
-# Enhanced-GAME80IC-on-CP/M
+# Enhanced GAME80IC on CP/M
 We have enhanced the functionality of GAME80IC so that BDOS CALL can be called from the GAME program.
 
 
