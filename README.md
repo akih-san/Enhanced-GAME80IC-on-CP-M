@@ -27,7 +27,7 @@ We have enhanced the functionality of GAME80IC so that BDOS CALL can be called f
     ・GAMEから機械語の呼び出しが出来る。メモリ操作と相まってGAMEと機械語のI/Fを簡単に
       取ることが出来る。
       当時のパソコンのシステム領域に直接アクセスすることが出来たので、アクションゲームや
-      システムプログラムを作るのに最適だったようです。
+      システムプログラムを作るのに最適でした。
 
 ＜GAME80、GAME80コンパイラについて＞
 
