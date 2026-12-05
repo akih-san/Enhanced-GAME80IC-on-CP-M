@@ -20,13 +20,6 @@ CP/M上で動くGAME80ICを公開しました。<br>
 ※Ver.04からは、Z80のコードを使っているので、8080、8085では動作しません。
 <br><br>
 
-
-https://gist.github.com/akih-san/cd55efc06da76afa260b7885efac8583
-
-<script src="https://gist.github.com/akih-san/cd55efc06da76afa260b7885efac8583.js"></script>
-
-
-
 # 1. GAME（GAME言語）とは？
 
 ### 概要
