@@ -54,8 +54,8 @@ CP/M上で動くGAME80ICを公開しました。<br>
    [言語「GAME」との出会い](https://gihyo.jp/lifestyle/serial/01/software_is_beautiful/0033)<br>
    [Game80 Compiler](https://github.com/snakajima/game-compiler)<br>
 
-    エンジニア・プログラマのJun Mizutani氏のソフトウェア公開サイトで詳しく解説されて
-    います。
+    エンジニア・プログラマのJun Mizutani氏のソフトウェア公開サイトで詳しく解説されています。
+
    [GAME80コンパイラ解説](https://www.mztn.org/rvtl/game80.html)<br>
 
 # 2. GAME80の文法
