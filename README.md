@@ -51,11 +51,12 @@ CP/M上で動くGAME80ICを公開しました。<br>
     GAME80コンパイラは、日本のソフトウェアエンジニア・実業家の中島聡さんが、高校生の頃に作成しました。
     （月刊アスキー1979年9月号）に掲載
 
-    https://gihyo.jp/lifestyle/serial/01/software_is_beautiful/0033
-    https://github.com/snakajima/game-compiler
+   [言語「GAME」との出会い](https://gihyo.jp/lifestyle/serial/01/software_is_beautiful/0033)<br>
+   [Game80 Compiler](https://github.com/snakajima/game-compiler)<br>
 
-    エンジニア・プログラマのJun Mizutani氏のソフトウェア公開サイトで詳しく解説されています。
-    https://www.mztn.org/rvtl/game80.html
+    エンジニア・プログラマのJun Mizutani氏のソフトウェア公開サイトで詳しく解説されて
+    います。
+   [GAME80コンパイラ解説](https://www.mztn.org/rvtl/game80.html)<br>
 
 # 2. GAME80の文法
 
