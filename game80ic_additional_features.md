@@ -4,17 +4,17 @@
 
 | コマンド入力                         |  説明            |
 |-------------------------------------|--------------------------|
-|GAME80IC \<filename\> | *filename*のGAMEプログラム（テキストファイル）を<br>プログラム先頭アドレス(=)に読み込む<br>(例)<br>D>GAME80IC LIFIG.GAM |
-|GAME80IC \<filename\> \/p\<load address\><br><br>\<load address\> : 16進定数 | *filename*のGAMEプログラム（テキストファイル）を<br>*load address*で指定したアドレスに読み込み、プログラム<br>先頭アドレス(=)を*load address*に更新する<br>(例)<br>D>GAME80IC LIFIG.GAM /p$3000 |
-|GAME80IC \<filename\> \/b\<load address\><br><br>\<load address\> : 16進定数 | *file name*をバイナリファイルとして、*load address*の<br>アドレスに読み込む<br>(例)<br>D>GAME80IC DUMP.COM /b$3000   |
+|GAME80IC \<filename\> | *__filename__* のGAMEプログラム（テキストファイル）を<br>プログラム先頭アドレス(=)に読み込む<br>(例)<br>D>GAME80IC LIFIG.GAM |
+|GAME80IC \<filename\> \/p\<load address\><br><br>\<load address\> : 16進定数 | *__filename__* のGAMEプログラム（テキストファイル）を<br> *__load address__* で指定したアドレスに読み込み、プログラム<br>先頭アドレス(=)を *__load address__* に更新する<br>(例)<br>D>GAME80IC LIFEG.GAM *__/p$3000__* |
+|GAME80IC \<filename\> \/b\<load address\><br><br>\<load address\> : 16進定数 | *__file name__* をバイナリファイルとして、*__load address__*の<br>アドレスに読み込む<br>(例)<br>D>GAME80IC DUMP.COM *__/b$3000__*   |
 
 ### 2) コマンド入力でプログラムファイル／バイナリファイルを読み込む(Rev.04)
 
 | コマンド入力                         |  説明            |
 |----------------------------|---------------------------|
-|\<\<filename                  | *filename*のGAMEGAMEプログラム（テキストファイル）をプログラム<br>先頭アドレス(=)に読み込む<br><br>(例)<br>\*READY<br><<LIFIG.GAM   |
-|\<\<filename /p\<load address\><br><br>\<load address\> : 16進定数  | *filename*のGAMEGAMEプログラム（テキストファイル）を*load address*で<br>指定したアドレスに読み込み、<br>プログラム先頭アドレス(=)を*load address*に更新する<br><br>(例)<br>\*READY<br><<LIFIG.GAM /p$3000  |
-|\<\<filename /b\<load address\><br><br>\<load address\> : 16進定数  | *file name*をバイナリファイルとして、*load address*に読み込む<br><br>(例)<br>\*READY<br><<DUMP.COM /b$3000    |
+| <<filename                  |  *__filename__* のGAMEGAMEプログラム（テキストファイル）をプログラム<br>先頭アドレス(=)に読み込む<br><br>(例)<br>\*READY<br><<LIFIG.GAM   |
+|\<\<filename /p\<load address\><br><br>\<load address\> : 16進定数  | *__filename__*のGAMEGAMEプログラム(テキストファイル)を、*__load address__* で<br>指定したアドレスに読み込み、<br>プログラム先頭アドレス(=)を *__load address__* に更新する<br><br>(例)<br>\*READY<br><<LIFIG.GAM *__/p$3000__*  |
+|\<\<filename /b\<load address\><br><br>\<load address\> : 16進定数  | *__file name__* をバイナリファイルとして、*__load address__* に読み込む<br><br>(例)<br>\*READY<br><<DUMP.COM *__/b$3000__*    |
 
  ※プログラム内での使用は不可
 
@@ -22,8 +22,8 @@
 
 | コマンド入力                |  説明            |
 |----------------------------|---------------------------|
-|>>filename | プログラム先頭アドレス(=)からのプログラムをテキストファイルとして、<br>*filename*でセーブする<br><br>(例)<br>\*READY<br>\>\>LIFIG.GAM  |
-|>>filename /b\<start adr\>,\<end adr\><br><br>\<start adr\> : 16進定数<br>\<end adr\> : 16進定数   |*start adr*から*end adr*で指定された、メモリ領域のバイナリデータを<br>filenameでセーブする<br><br>(例)<br>\*READY<br>\>\>SAMPLE.BIN /b$3000,$3fff |
+|\>\>filename | プログラム先頭アドレス(=)からのプログラムをテキストファイルとして、<br> *__file name__*でセーブする<br><br>(例)<br>\*READY<br>\>\>LIFIG.GAM  |
+|\>\>filename /b\<start adr\>,\<end adr\><br><br>\<start adr\> : 16進定数<br>\<end adr\> : 16進定数   |*start adr*から*end adr*で指定された、メモリ領域のバイナリデータを<br>filenameでセーブする<br><br>(例)<br>\*READY<br>\>\>SAMPLE.BIN /b$3000,$3fff |
 
 ※プログラム内での使用は不可
 
