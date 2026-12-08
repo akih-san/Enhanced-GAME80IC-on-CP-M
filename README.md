@@ -58,4 +58,7 @@ CP/M上で動くGAME80ICを公開しました。<br>
 
    [GAME80コンパイラ解説](https://www.mztn.org/rvtl/game80.html)<br>
 
-# GAME言語の文法
+### GAME言語の文法
+
+文法については、[GAME言語文法](https://github.com/akih-san/Enhanced-GAME80IC-on-CP-M/blob/main/GAME_Syntax.md)を参照の事。
+
