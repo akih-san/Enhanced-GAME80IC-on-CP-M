@@ -1,0 +1,59 @@
+10 "<<< FILE LOAD & DUMP PROGRAM >>>" /
+20 j=0 o=&+$10 z=$114 p=$5c "INPUT FILE NAME ? "
+25### line input ###
+30 i=$ ;=i=$1b #=-1
+40 ;=i=$d o:j)=0 #=300
+49### Back space control ###
+50 ;=#(i=$8) #=80
+60 ;=j=0 #=30
+70 !=200 j=j-1 #=30
+79### Check input character ###
+80 ;=i<$20 #=30
+90 ;=i=$7f #=60
+99### check Key buffer overflow ###
+100 ;=j=80 !=200 #=30
+109### save key lower to upper & save ###
+110 ;=(i>=$61)*(i<=$7a) i=i-$20
+120 o:j)=i j=j+1 #=30
+199### Back space display control ###
+200 $=$8 " " $=$8 ]
+299### Make FCB ###
+300 p:0)=0 i=1,11 p:i)=$20 @=i+1 j=0 i=1
+310 a=o:j) ;=#(o:1)=$3a) #=400
+319### check disk No. ###
+320 ;=(a>=$41)*(a<=$50) p:0)=a-$40 j=2 #=400
+330 / "ERROR DISK NO.!" / #=-1
+399### copy filename to FCB ###
+400 k=0
+410 a=o:j) ;=a=0 #=490
+420 ;=a=$2e #=450
+430 p:i)=a j=j+1 k=k+1 i=i+1 ;=k<8 #=410
+440 ;=o:j)=$2e #=450
+445 / "FILE NAME ERROR!" / #=-1
+450 i=9 j=j+1 k=0
+460 a=o:j) ;=a=0 #=490
+470 p:i)=a i=i+1 j=j+1 k=k+1 ;=k<3 #=460
+480 ;=#(o:j)=0) #=445
+490 r=$4000 / "LOAD ADDRESS (>=$4000) ? " r=? ;=#(r<$4000) #=500
+495 / "LOAD ADDRESS ERROR" / #=-1
+500 s=r !=2000 !=1000
+510 !=2100 ;=z:0)=0 r=r+128 !=1000 #=510
+520 / "END READ FILE($" ??=s " - $" ??=r ")" /
+600 i=0
+610 ??=s+i " "
+620 j=0,15 ?$=s:i+j) " " @=j+1
+630 j=0,15 a=s:i+j) ;=a<$20 "." #=660
+640 ;=a>$7e "." #=660
+650 $=a
+660 @=j+1 /
+670 i=i+j ;=s+i<r #=610
+680 "END READ FILE DUMP" / #=-1
+999### set DMA address ###
+1000 z:2)=$1a z(2)=r >=$112 ]
+1999### OPEN FILE p:12) & P:32) must set 0 ###
+2000 p:12)=0 p:32)=0
+2010 z:2)=$0f z(2)=p >=$112 ;=z:0)=255 "FILE NOT FOUND!" #=-1
+2020 ]
+2099### READ FILE ###
+2100 z:2)=$14 z(2)=p >=$112 ]
+

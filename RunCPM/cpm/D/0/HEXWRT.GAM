@@ -1,0 +1,121 @@
+10 "<<< MAKE HEX FILE FROM MEMORY >>>" /
+20 o=&+$10 z=$114 p=$5c v=o+46 b=v+2 g=$80 h=0 l=0
+30 "START ADDRESS (>=$4000) ? " r=? 
+35 ;=r=0 "SET ADDRESS $4000" r=$4000
+40 "END ADDRESS ? " e=? ;=e>r #=60
+50 / "ADDRESS ERROR" / #=-1
+60 "LOAD OFFSET(default:0) ? " f=?
+70 "HEX-FILE NAME TO WRITE ? " j=0
+80### line input ###
+90 i=$ ;=i=$1b #=-1
+100 ;=i=$d b:j)=0 / #=250
+110### Back space control ###
+120 ;=#(i=$8) #=150
+130 ;=j=0 #=80
+140 !=230 j=j-1 #=80
+150### Check input character ###
+160 ;=i<$20 #=80
+170 ;=i=$7f #=110
+180### check Key buffer overflow ###
+190 ;=j=80 !=230 #=80
+200### save key lower to upper & save ###
+210 ;=(i>=$61)*(i<=$7a) i=i-$20
+220 b:j)=i j=j+1 #=80
+230### Back space display control ###
+240 $=$8 " " $=$8 ]
+250### Make FCB ###
+260 p:0)=0 i=1,11 p:i)=$20 @=i+1 j=0 i=1
+270 a=b:j) ;=#(b:1)=$3a) #=310
+280### check disk No. ###
+290 ;=(a>=$41)*(a<=$50) p:0)=a-$40 j=2 #=310
+300 / "ERROR DISK NO.!" / #=-1
+310### copy filename to FCB ###
+320 k=0
+330 a=b:j) ;=a=0 #=420
+340 ;=a=$2e #=380
+350 p:i)=a j=j+1 k=k+1 i=i+1 ;=k<8 #=330
+360 ;=b:j)=$2e #=380
+370 / "FILE NAME ERROR!" / #=-1
+380 i=9 j=j+1 k=0
+390 a=b:j) ;=a=0 #=420
+400 p:i)=a i=i+1 j=j+1 k=k+1 ;=k<3 #=390
+410 ;=#(b:j)=0) #=370
+420### open, delete file, and make file ###
+430 !=1100 ;=z:0)=255 #=450
+440 !=1140
+450 !=1160 ;=a:0)=255 / "DISK FULL ! " #=-1
+460### set dma
+470 !=1080
+480### hex format first 3 characters val B:free
+490### :10
+500### c:check sum = $10
+510 o:0)=$3a o:1)=$31 o:2)=$30
+520### make load offset, update checksum
+530 t=e-r+1 ;=t>=16 c=$10 i=3 #=550
+540 i=1 c=t !=990 
+550 t=f !=930 v(0)=f c=c+v:0)+v:1)
+560### make REC TYPE 00
+570### REC TYPE 00, then checksum dose not change
+580 t=0 !=990
+590### make DATA field. update checksum
+600 k=0
+610 t=r:k) !=990 c=c+t k=k+1 a=r+k-1 ;=a=e l=1 #=640
+620 ;=k=16 #=640
+630 #=610
+640### make check sum
+650 c=-c v(0)=c t=v:0) !=990
+660### make delimiter
+670 o:i)=$0d o:i+1)=$0a o:i+2)=0
+680 !=720 !=750 r=r+k f=f+k
+690 ;=#(l=1) #=530
+700 !=880 l=2 !=750
+710 / "END HEX FILE WRITE" #=-1
+720#### print 1 line hex format
+730 i=0 @ $=o:i) i=i+1 @=(#(o:i)))
+740 ]
+750### copy hex_data to DMA buffer
+760### and control file writhing
+770### g:DMA buffer h:write buffer pointer
+780 i=0 
+790 g:h)=o:i) h=h+1 i=i+1 ;=h=$80 !=830
+800 ;=#(o:i)=0) #=790
+810 ;=l=2 ;=#(h=0) #=850
+820 ]
+830 h=0 !=1180 ;=#(z:0)=0) !=1120 / "FILE WRITE ERROR!" #=-1
+840 ]
+850 @ g:h)=$1a h=h+1 @=(h=$80)
+860 !=830 !=1120
+870 ]
+880### make End of File Record ###
+890 i=1,7 o:i)=$30 @=i+1
+900 o:i)=$31 o:i+1)=$46 o:i+2)=$46
+910 o:i+3)=$0d o:i+4)=$0a o:i+5)=$1a o:i+6)=$00
+920 !=720 ]
+930### make 4 characters from 4 digits hex
+940### input t, i:pointer
+950### used a, b. t is not saved.
+960 v(0)=t a=v:1)/$10 b=%a !=1050
+970 a=b !=1050
+980 t=v:0)
+990### make 2 characters from 2 digits hex
+1000### input t, i:pointer
+1010### used a, b. t is not saved.
+1020 a=t/$10 b=%a !=1050
+1030 a=b !=1050
+1040 ]
+1050 a=a+$30 ;=a>=$3a a=a+7
+1060 o:i)=a i=i+1
+1070 ]
+1080### set DMA address ###
+1090 z:2)=$1a z(2)=g >=$112 ]
+1100### OPEN FILE p:12) & P:32) must set 0  ###
+1110 p:12)=0 p:32)=0 z:2)=$0f z(2)=p >=$112 ]
+1120### CLOSE FILE  ###
+1130 z:2)=$10 z(2)=p >=$112 ]
+1140### DELETE FILE ###
+1150 z:2)=$13 z(2)=p >=$112 ]
+1160### MAKE FILE  ###
+1170 z:2)=$16 z(2)=p >=$112 ]
+1180### WRITE FILE  ###
+1190 z:2)=$15 z(2)=p >=$112 ]
+
