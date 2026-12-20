@@ -6,22 +6,22 @@ DRIVEJ.DSKは、CP/Mのディスクイメージファイルです。<br>
 ブロックサイズ 2048<br>
 スキュー 0<br>
 <br>
-;<br>
-;       disk parameter block for harddisk<br>
-;<br>
-HDBLK:<br>
-    DEFW    128     ;sectors per track<br>
-    DEFB    4       ;block shift factor<br>
-    DEFB    15      ;block mask<br>
-    DEFB    0       ;extent mask<br>
-    DEFW    2039    ;disk size-1<br>
-    DEFW    1023    ;directory max<br>
-    DEFB    255     ;alloc 0<br>
-    DEFB    255     ;alloc 1<br>
-    DEFW    0       ;check size<br>
-    DEFW    0       ;track offset<br>
+    ;
+    ;       disk parameter block for harddisk
+    ;
+    HDBLK:
+        DEFW    128     ;sectors per track
+        DEFB    4       ;block shift factor
+        DEFB    15      ;block mask
+        DEFB    0       ;extent mask
+        DEFW    2039    ;disk size-1
+        DEFW    1023    ;directory max
+        DEFB    255     ;alloc 0
+        DEFB    255     ;alloc 1
+        DEFW    0       ;check size
+        DEFW    0       ;track offset
 
-ディスクの内容は、[RunCPM/cpm/D/0](RunCPM/cpm/D/0)になります。<br>
+    ディスクの内容は、[RunCPM/cpm/D/0](RunCPM/cpm/D/0)になります。
 
 [EMUZ80PIC_SD](https://github.com/akih-san/EMUZ80PIC_SD/tree/main)のSBCで動作確認しました。<br>
 
