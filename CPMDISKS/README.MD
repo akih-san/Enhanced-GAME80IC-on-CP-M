@@ -6,6 +6,7 @@ DRIVEJ.DSKは、CP/Mのディスクイメージファイルです。<br>
 ブロックサイズ 2048<br>
 スキュー 0<br>
 <br>
+
     ;
     ;       disk parameter block for harddisk
     ;
