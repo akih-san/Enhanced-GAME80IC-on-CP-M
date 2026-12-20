@@ -26,3 +26,4 @@ DRIVEJ.DSKは、CP/Mのディスクイメージファイルです。<br>
 
 [EMUZ80PIC_SD](https://github.com/akih-san/EMUZ80PIC_SD/tree/main)のSBCで動作確認しました。<br>
 
+![](/photo/IMG_20261218_155644806.jpg)
