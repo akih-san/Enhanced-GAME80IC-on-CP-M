@@ -72,3 +72,6 @@ GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまと
 
 追加された機能については、[GAME80IC追加機能](https://github.com/akih-san/Enhanced-GAME80IC-on-CP-M/blob/main/game80ic_additional_features.md)を参照の事。
 
+https://github.com/user-attachments/assets/450c1c4d-3c97-4e06-bc24-a4a85abaea91
+
+
