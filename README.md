@@ -77,22 +77,25 @@ GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまと
 
 ## (2) BDOS CALL呼び出し機能を使ったサンプルプログラム
 
-BDOS CALLを使った[サンプルプログラム](https://github.com/akih-san/Enhanced-GAME80IC-on-CP-M/tree/main/RunCPM/cpm/D/0)として、
+４つのBDOS CALLを使った[サンプルプログラム](https://github.com/akih-san/Enhanced-GAME80IC-on-CP-M/tree/main/RunCPM/cpm/D/0)を用意しました。
 
-    (1) DIR.GAM　－　ディスク内容を表示する
-    (2) LOADF.GAM　－　ファイルを指定したメモリアドレスにロードし、ダンプする
-    (3) HEXWRT.GAM　－　指定したアドレスのメモリ内容をインテルHEXファイルとしてライトする
-    (4) RENUM.GAM　－　指定したGAMEプログラムファイルを読み込んで、行番号をリナンバーしファイル（拡張子はREM）に書き出す。
+    (1) DIR.GAM　－　ディスク内容を表示
+    (2) LOADF.GAM　－　ファイルを指定したメモリアドレスにロードし、ダンプ
+    (3) RENUM.GAM　－　GAMEプログラムの行番号をリナンバー
+    (4) HEXWRT.GAM　－　指定したアドレスのメモリ内容をインテルHEXファイルとしてライト
 
-を、用意しました。<br>
 拡張子を便宜上「GAM」としていますが、GAME80ICでは拡張子を意識していません。プログラムファイルは単なるテキストファイルです。<br>
 <br>
 
-### DIR.GAM　－　ディスク内容を表示する
+### DIR.GAM　－　ディスク内容を表示
 
 https://github.com/user-attachments/assets/2556d5db-e52e-4dae-80b7-3e5536b437d8
 
-### LOADF.GAM　－　ファイルを指定したメモリアドレスにロードし、ダンプする
+### LOADF.GAM　－　ファイルを指定したメモリアドレスにロードし、ダンプ
 
 https://github.com/user-attachments/assets/3aaddecc-dc0f-4da4-a3d5-e545bd7cc5b5
+
+### RENUM.GAM　－　GAMEプログラムの行番号をリナンバー
+
+https://github.com/user-attachments/assets/e6612d3b-fbd8-44e1-84f2-5bad9675e02d
 
