@@ -3,6 +3,8 @@
 # Enhanced GAME80IC on CP/M
 We have enhanced the functionality of GAME80IC so that BDOS CALL can be called from the GAME program.
 
+![](/photo/opening.png)
+
 # はじめに
 <br>
 GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまとめたものです。<br>
