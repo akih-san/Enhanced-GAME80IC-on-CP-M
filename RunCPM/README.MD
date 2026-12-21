@@ -7,4 +7,7 @@ RunCPMは現在、Arduino DUE、Teensy 3.5以降、ESP32、および一部のSTM
 また、ソースコードはWindows、Mac OS X、Linux、FreeBSD等でも動かせるように設計されています。<br>
 <br>
 RunCPMにつていは、[Raspberrypi Zero V1.3でRunCPM](https://note.com/neko_azuki/n/n3ef971d394bd)で、導入までの解説をしていますので、参考にしてください。
+<br>
+
+![RunCPM](/photo/RunCPM.jpg)
 
