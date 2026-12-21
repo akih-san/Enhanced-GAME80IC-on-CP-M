@@ -22,7 +22,7 @@ DRIVEJ.DSKは、CP/Mのディスクイメージファイルです。<br>
         DEFW    0       ;check size
         DEFW    0       ;track offset
 
-ディスクの内容は、[RunCPM/cpm/D/0](RunCPM/cpm/D/0)になります。
+ディスクの内容は、[/RunCPM/cpm/D/0](RunCPM/cpm/D/0)になります。
 
 ![](/photo/IMG_20261218_155644806.jpg)
 ![](/photo/IMG_20261220_162813894.jpg)
