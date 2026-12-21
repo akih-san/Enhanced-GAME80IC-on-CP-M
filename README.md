@@ -73,4 +73,18 @@ GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまと
 ## GAME80ICで追加された機能
 
 追加された機能については、[GAME80IC追加機能](https://github.com/akih-san/Enhanced-GAME80IC-on-CP-M/blob/main/game80ic_additional_features.md)を参照。
+<br><br>
+
+# 3. BDOS CALL呼び出し機能を使ったサンプルプログラム
+
+BDOS CALLを使った[サンプルプログラム](https://github.com/akih-san/Enhanced-GAME80IC-on-CP-M/tree/main/RunCPM/cpm/D/0)として、
+
+    (1) DIR.GAM　－　ディスク内容を表示する
+    (2) LOADF.GAM　－　ファイルを指定したメモリアドレスにロードし、ダンプする
+    (3) HEXWRT.GAM　－　指定したアドレスのメモリ内容をインテルHEXファイルとしてライトする
+    (4) RENUM.GAM　－　指定したGAMEプログラムファイルを読み込んで、行番号をリナンバーしファイル（拡張子はREM）に書き出す。
+
+を、用意しました。<br>
+拡張子を便宜上「GAM」としていますが、GAME80ICでは拡張子を意識していません。プログラムファイルは単なるテキストファイルです。<br>
+
 
