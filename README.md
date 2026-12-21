@@ -24,7 +24,7 @@ CP/M上で動くGAME80ICを公開しました。<br>
   
 # 1. GAME（GAME言語）とは？
 
-### 概要
+### (1) 概要
 
     1978年に大西博氏によって『月刊アスキー』誌上で発表された、Tiny BASICをベースにした
     記号化プログラミング言語です（General Algorithmic Micro Expressions の略）。
@@ -32,7 +32,7 @@ CP/M上で動くGAME80ICを公開しました。<br>
     当初はモトローラ6800用として登場しましたが、1979年1月号の『GAME80』（8080系用）を皮切りに、
     Z80（『GAME-Z80』）、6502（『GAME65』）など、当時の主要なあらゆるCPUへと次々に移植されました。
 
-### 特徴
+### (2) 特徴
 
     ・予約語（GOTOやPRINTなど）を「#」「?」などの1文字の記号に置き換えることで、
       メモリ消費を極限まで抑えつつ高速に動作する。
@@ -45,7 +45,7 @@ CP/M上で動くGAME80ICを公開しました。<br>
       当時のパソコンのシステム領域に直接アクセスすることが出来たので、アクションゲームや
       システムプログラムを作るのに最適でした。
 
-### GAME80、GAME80コンパイラについて
+### (3) GAME80、GAME80コンパイラについて
 
     GAME80は、高岡洋一さんによってTK-80BS用に作成されたもので、ASCII誌の1979年1月号に掲載されました。
     ソースコードは公開されていないみたいです。
@@ -60,7 +60,7 @@ CP/M上で動くGAME80ICを公開しました。<br>
 
    [GAME80コンパイラ解説](https://www.mztn.org/rvtl/game80.html)<br>
 
-### GAME言語の文法
+### (4) GAME言語の文法
 
 文法については、[GAME言語文法](https://github.com/akih-san/Enhanced-GAME80IC-on-CP-M/blob/main/GAME_Syntax.md)を参照。
 
@@ -70,12 +70,12 @@ GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまと
 その後、[GAME and VTL for CP/M](https://github.com/akih-san/GAME-and-VTL-for-CP-M/tree/main)で、CP/M上で動くGAME80ICを公開しました。<br>
 最新版のVer.04ではファイルのロード／セーブと、プログラムでCP/MのBDOS CALLを呼び出す機能を追加しています。
 
-## GAME80ICで追加された機能
+## (1) GAME80ICで追加された機能
 
 追加された機能については、[GAME80IC追加機能](https://github.com/akih-san/Enhanced-GAME80IC-on-CP-M/blob/main/game80ic_additional_features.md)を参照。
 <br><br>
 
-# 3. BDOS CALL呼び出し機能を使ったサンプルプログラム
+## (2) BDOS CALL呼び出し機能を使ったサンプルプログラム
 
 BDOS CALLを使った[サンプルプログラム](https://github.com/akih-san/Enhanced-GAME80IC-on-CP-M/tree/main/RunCPM/cpm/D/0)として、
 
