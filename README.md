@@ -86,9 +86,13 @@ BDOS CALLを使った[サンプルプログラム](https://github.com/akih-san/E
 
 を、用意しました。<br>
 拡張子を便宜上「GAM」としていますが、GAME80ICでは拡張子を意識していません。プログラムファイルは単なるテキストファイルです。<br>
-<br><br>
+<br>
 
 ### DIR.GAM　－　ディスク内容を表示する
 
 https://github.com/user-attachments/assets/2556d5db-e52e-4dae-80b7-3e5536b437d8
+
+### LOADF.GAM　－　ファイルを指定したメモリアドレスにロードし、ダンプする
+
+https://github.com/user-attachments/assets/3aaddecc-dc0f-4da4-a3d5-e545bd7cc5b5
 
