@@ -223,10 +223,17 @@ clr_lp:
 	jr	z, G_READY	; Nothing read request
 	
 	; check option /B or /P
+	inc	hl
+	ex	de, hl
 	ld	c, a
+	xor	a
+	ld	b, a
+	add	hl, bc
+	ld	(hl), a		; set NULL for string end
+	ex	de, hl
+
 	ld	a, 1
 	ld	(rw_sw), a	; set reading mode
-	inc	hl
 	call	chk_op		; check option sw. /B or /P
 	call	open_file
 	
@@ -1143,7 +1150,9 @@ skip_1:
 	ld	a, 1
 	ld	(rw_sw), a	; set reading mode
 	push	hl
-	ld	c, 14		;string length "12345678.ABC /" = 14
+
+;	ld	c, 14		;string length "12345678.ABC /" = 14
+
 	call	chk_op
 	pop	hl
 
@@ -1194,7 +1203,9 @@ pass_1:
 
 	ld	(rw_sw), a	; set '>' : writing mode
 	push	hl
-	ld	c, 14		;string length "12345678.ABC /" = 14
+
+;	ld	c, 14		;string length "12345678.ABC /" = 14
+
 	call	chk_op
 	pop	hl
 
@@ -1670,7 +1681,6 @@ gl001:	cp	' '
 	ld	a, e		; restore key
 	call	PUTCH
 
-;	ld	a, e		; restore key
 	cp	'a'
 	jr	c, gl1
 	cp	'z'+1
@@ -1733,7 +1743,9 @@ chk_op1:
 	inc	hl
 	cp	'/'
 	jr	z, chk_nxt1
-	dec	c
+
+;	dec	c
+	or	a
 	jr	nz, chk_op1
 
 	;no address specified
