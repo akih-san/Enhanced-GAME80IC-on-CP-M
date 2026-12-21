@@ -1,7 +1,7 @@
 10 "<<< MAKE HEX FILE FROM MEMORY >>>" /
 20 o=&+$10 z=$114 p=$5c v=o+46 b=v+2 g=$80 h=0 l=0
-30 "START ADDRESS (>=$4000) ? " r=? 
-35 ;=r=0 "SET ADDRESS $4000" r=$4000
+30 "START ADDRESS ? " r=? 
+35 ;=r=0 "SET ADDRESS $0000" /
 40 "END ADDRESS ? " e=? ;=e>r #=60
 50 / "ADDRESS ERROR" / #=-1
 60 "LOAD OFFSET(default:0) ? " f=?
