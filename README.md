@@ -99,3 +99,8 @@ https://github.com/user-attachments/assets/3aaddecc-dc0f-4da4-a3d5-e545bd7cc5b5
 
 https://github.com/user-attachments/assets/e6612d3b-fbd8-44e1-84f2-5bad9675e02d
 
+### HEXWRT.GAM　－　指定したアドレスのメモリ内容をインテルHEXファイルとしてライト
+
+https://github.com/user-attachments/assets/4ce75a3f-b296-432a-b4e2-1728c737ac32
+
+
