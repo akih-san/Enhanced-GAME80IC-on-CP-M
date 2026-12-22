@@ -12,6 +12,10 @@ GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまと
 [EMUZ80-MON Rev.B03](https://github.com/akih-san/EMUZ80-MON/tree/main/Rev.B03) で初めて公開しました。
 その後、[GAME and VTL for CP/M](https://github.com/akih-san/GAME-and-VTL-for-CP-M/tree/main)で
 CP/M上で動くGAME80ICを公開しました。<br>
+しかし、CP/M上で動くようにしただけで、プログラムの読み込みはコンソールから流し込む従来のやり方のままでした。<br>
+CP/M上で動かすのであれば、プログラムファイルのロード／セーブくらいは出来ないと不便です。CP/Mらしくないです。<br>
+もうちょっと、CP/Mで遊べるようにしたいと思ったので、プログラムファイルのロード位は出来るようにしたいと
+機能拡張を検討したところ、欲が出ちゃいました(笑)<br>
 <br>
 今回、GAME80ICに、以下の機能拡張を追加し、Ver.04としました。<br>
 <br>
@@ -20,8 +24,25 @@ CP/M上で動くGAME80ICを公開しました。<br>
 (3) プログラムで、*__CP/MのBDOS CALLを呼び出す機能__* <br>
 <br>
 ※Ver.04からは、Z80のコードを使っているので、8080、8085では動作しません。<br>
-<br>
-  
+
+    (1)起動時のファイルロード例
+    　　D>GAME80IC HEXWRT.GAM
+        D>GAME80IC DUMP.COM /B$8000　アドレス指定で、バイナリファイルのロード
+
+    (2)コマンド入力でファイルのロード／セーブ例
+        <<HEXWRT.GAM          プログラムファイルを実行アドレスにロード
+        <<HEXWRT.GAM /P$4000  プログラムファイルをメモリ$4000から読み込み、プログラム実行アドレスを$4000に設定
+        <<DUMP.COM /B$8000    アドレス指定で、バイナリファイルとしてロード
+        >>SAMPLE.GAM          実行アドレスにあるプログラムをSAMPLE.GAMファイルとしてセーブ
+        >>A.BIN /B$8000,$83FF メモリの$8000,$83FFまでの領域を、A.BINとしてセーブ
+        
+    (3)BDOS CALLの呼び出し例
+        20 z=$114 r=$8000 !=6000 #=-1
+        6000### set DMA address ###
+        6010 z:2)=$1a z(2)=r >=$112 ]  BDOS CALL $1A : DMAアドレスを$8000に設定
+
+詳細は、[GAME80IC追加機能](https://github.com/akih-san/Enhanced-GAME80IC-on-CP-M/blob/main/game80ic_additional_features.md)を参照。<br>
+
 # 1. GAME（GAME言語）とは？
 
 ### (1) 概要
