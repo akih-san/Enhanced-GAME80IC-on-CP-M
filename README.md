@@ -11,7 +11,7 @@ GAME80ICは、GAME80インタプリタとGAME80コンパイラを一つにまと
 
 [EMUZ80-MON Rev.B03](https://github.com/akih-san/EMUZ80-MON/tree/main/Rev.B03) で初めて公開しました。
 その後、[GAME and VTL for CP/M](https://github.com/akih-san/GAME-and-VTL-for-CP-M/tree/main)で
-CP/M上で動くGAME80ICを公開しました。<br>
+CP/M上で動くGAME80ICを公開しました。<br><br>
 しかし、CP/M上で動くようにしただけで、プログラムの読み込みはコンソールから流し込む従来のやり方のままでした。<br>
 CP/M上で動かすのであれば、プログラムファイルのロード／セーブくらいは出来ないと不便です。CP/Mらしくないです。<br>
 もうちょっと、CP/Mで遊べるようにしたいと思ったので、プログラムファイルのロード位は出来るようにしたいと
