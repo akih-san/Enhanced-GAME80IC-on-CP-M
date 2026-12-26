@@ -116,6 +116,15 @@ https://github.com/user-attachments/assets/3aaddecc-dc0f-4da4-a3d5-e545bd7cc5b5
 
 ### RENUM.GAM　－　GAMEプログラムの行番号をリナンバー
 
+    リナンバープログラムでは、単純に行番号を付け替えるプログラムです。
+    計算式を使った、ジャンプ、サブルーチンコールは、リナンバーするプログラムの内容を
+    理解する必要があるため、対応することが出来ません。
+
+    （対応出来ない例）
+    #=I+k
+    !=i*10
+
+
 https://github.com/user-attachments/assets/e6612d3b-fbd8-44e1-84f2-5bad9675e02d
 
 ### HEXWRT.GAM　－　指定したアドレスのメモリ内容をインテルHEXファイルとしてライト
